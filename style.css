@@ -1,0 +1,120 @@
+:root {
+    --bg: #121212;
+    --text: #e0e0e0;
+    --card-bg: #2c2c2c;
+    --header-bg: #1e1e1e;
+    --accent: #00bcd4;
+}
+
+body.dark {
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+body.light {
+    --bg: #f4f4f4;
+    --text: #1e1e1e;
+    --card-bg: #ffffff;
+    --header-bg: #e5e5e5;
+    --accent: #007c91;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.header,
+.footer {
+    background-color: var(--header-bg);
+}
+
+.nav-link {
+    color: var(--text);
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--accent);
+}
+
+.hero {
+    background: linear-gradient(135deg, #1e1e1e, #121212);
+}
+
+.hero-btn {
+    padding: 12px 28px;
+    background-color: var(--accent);
+    color: #000;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.hero-btn:hover {
+    transform: translateY(-2px);
+}
+
+.feature-card,
+.project-card,
+.testimonial,
+.contact-form {
+    background-color: var(--card-bg);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover,
+.project-card:hover,
+.testimonial:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.6);
+}
+
+.testimonial p::before {
+    content: "“";
+    font-size: 2rem;
+    color: var(--accent);
+}
+
+.testimonial p::after {
+    content: "”";
+    font-size: 2rem;
+    color: var(--accent);
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    background-color: var(--card-bg);
+    color: var(--text);
+    border: none;
+}
+
+.form-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--accent);
+}
+
+.theme-btn {
+    border: 2px solid var(--accent);
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: var(--accent);
+    cursor: pointer;
+}
+
+.theme-btn:hover {
+    background-color: var(--accent);
+    color: #000;
+}
+
+.project-link {
+    color: var(--accent);
+    font-weight: bold;
+    text-decoration: none;
+}
